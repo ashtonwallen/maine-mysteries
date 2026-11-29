@@ -1,0 +1,18 @@
+# Big or re-downloadable files stay out of git
+**/data/
+*.tif
+*.tiff
+*.pdf
+*.npy
+*.npz
+arnold-1775/out/terrain/
+arnold-1775/out/topo/
+arnold-1775/out/overview/
+arnold-1775/out/view/
+lost-farms/out/tiles/
+lost-farms/out/panels/
+lost-farms/out/zoom/
+__pycache__/
+.venv/
+pow-camps/out/lidar/
+crash-scars/out/lidar/
