@@ -8,6 +8,7 @@ Research on lost or disputed locations in Maine using public lidar, old maps, ae
 | [arnold-1775](arnold-1775/) | Benedict Arnold's 1775 march to Quebec, especially at the Great Carrying Place | Building an inventory of USGS aerial and satellite photos along the route. The Arnold Expedition Historical Society found the expedition's log hospital in 2011. |
 | [lost-farms](lost-farms/) | Vanished farms, schools, logging camps, and stations around Moosehead Lake | Checked 75 candidates against lidar and old maps and ranked the 11 strongest leads. |
 | [pow-camps](pow-camps/) | German prisoner-of-war camps at Spencer Lake and Seboomook during World War II | Waiting on aerial photos from 1951 and 1959. A 1958 map marks “Hobbstown Depot Camp” at the head of Fish Pond. The 1932 map doesn't show it, and lidar shows gravel pits there now. |
+| Pittston icehouses | Independent Ice Company plant remains | Closed as a discovery lead. Earlier archaeological reports already document foundations and pier remains. |
 | [crash-scars](crash-scars/) | Loring Air Force Base B-52G crash on September 4, 1969 | The crash site is still unconfirmed. See the [search notes](#loring-b-52-crash) below. |
 
 The [shortlist](shortlist.md) has the other leads and notes on which ones were worth following.
